@@ -1,0 +1,16 @@
+{
+  "version": "1.0.0",
+  "model_name": "YoursWoLong",
+  "description": "Initial trained model",
+  "training_date": "2026-06-26",
+  "total_epochs": 50,
+  "best_epoch": 50,
+  "config_file": "config.yaml",
+  "dataset": "Chinese dataset",
+  "framework": "PyTorch",
+  "performance": {
+    "accuracy": "待评估",
+    "loss": "待评估"
+  },
+  "notes": "Initial version"
+}
