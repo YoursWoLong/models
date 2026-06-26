@@ -8,6 +8,11 @@
   "config_file": "config.yaml",
   "dataset": "Chinese dataset",
   "framework": "PyTorch",
+  "model_files": {
+    "best": "best.pth (1.13 GB)",
+    "last": "last.pth",
+    "epoch_50": "epoch_50.pth (1.13 GB)"
+  },
   "performance": {
     "accuracy": "待评估",
     "loss": "待评估"
